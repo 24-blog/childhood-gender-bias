@@ -14,7 +14,8 @@ Gender-Based Comments on Children’s Education and Career Paths: Incidence and 
 
 上掲グラフの20代へ注目し有意差検定および残差分析を実施した結果、男性は女性と比べ『(進路選択時に)外部から意思干渉を受けた経験がある』と答えた割合が有意に高く、他方『経験なし』と回答する女性が有意に多い傾向を示した。
 
-論証∶https://24-blog.github.io/childhood-gender-bias/
+論証プロセス<br>
+https://24-blog.github.io/childhood-gender-bias/
 
 このことから、女性よりも「男性の方が」進路選択において意思干渉を受けやすい実態が示唆される。
 
